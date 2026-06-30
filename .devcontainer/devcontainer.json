@@ -1,0 +1,9 @@
+{
+  "name": "Debian Desktop Codespace",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "runArgs": ["--privileged"],
+  "postCreateCommand": "chmod +x .devcontainer/start-desktop.sh",
+  "postStartCommand": ".devcontainer/start-desktop.sh &"
+}
